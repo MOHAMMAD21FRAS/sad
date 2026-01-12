@@ -1,0 +1,66 @@
+-- ============================================
+-- More exclusive content you will find here:
+-- Cleaned and working - hot scripts and more.
+--
+-- https://unlocknow.net/releases
+-- https://discord.gg/unlocknoww
+-- ============================================
+
+
+
+Locales["fr"] = {
+  dashboard_title = "TABLEAU DE BORD",
+  dashboard_subtitle = "Paramètres",
+  close = "Fermer",
+  close_hud = "Gestionnaire HUD",
+  search_placeholder = "Rechercher paramètres HUD...",
+  reset_all = "Réinitialiser tout",
+  hud_themes_section = "Thèmes HUD",
+  global_settings_section = "Paramètres globaux",
+  primary_color_title = "Couleur principale",
+  primary_color_desc = "Personnaliser la couleur principale",
+  secondary_color_title = "Couleur secondaire",
+  secondary_color_desc = "Personnaliser la couleur secondaire",
+  success_color_title = "Couleur de succès",
+  success_color_desc = "Personnaliser la couleur de notification de succès",
+  error_color_title = "Couleur d'erreur",
+  error_color_desc = "Personnaliser la couleur de notification d'erreur",
+  health_color_title = "Couleur de santé",
+  health_color_desc = "Personnaliser la couleur de notification de santé",
+  armor_color_title = "Couleur d'armure",
+  armor_color_desc = "Personnaliser la couleur de notification d'armure",
+  hunger_color_title = "Couleur de faim",
+  hunger_color_desc = "Personnaliser la couleur de notification de faim",
+  thirst_color_title = "Couleur de soif",
+  thirst_color_desc = "Personnaliser la couleur de notification de soif",
+  stamina_color_title = "Couleur d'endurance",
+  stamina_color_desc = "Personnaliser la couleur de notification d'endurance",
+  mapstate_title = "État de la carte",
+  mapstate_desc = "Choisissez l'état de votre carte",
+  mapstate_show = "Afficher",
+  mapstate_onlycar = "Seulement voiture",
+  mapstate_hide = "Cacher",
+  mapform_title = "Forme de la carte",
+  mapform_disc = "Sélectionnez la forme de votre carte",
+  mapform_rett = "Rectangulaire",
+  mapform_circle = "Cercle",
+  hudtheme_title = "Thème HUD",
+  hudtheme_desc = "Sélectionnez le thème HUD",
+  hudtheme_main = "Principal",
+  hudtheme_second = "Secondaire",
+  ui_move_title = "Déplacer l'UI",
+  ui_move_desc = "Personnalisez la position de votre HUD",
+  ui_move_action = "Ouvrir l'éditeur",
+  exit_editor = "Quitter l'éditeur",
+  save_config = "Sauvegarder",
+  reset = "Réinitialiser",
+  load = "Charger",
+  editor_mode_active = "Mode éditeur actif",
+  editor_mode_drag_hint = "Faites glisser les poignées bleues pour repositionner les éléments",
+  server_name = "Nom du serveur",
+  roleplay = "Jeu de rôle",
+  mph = "MPH",
+  bank = "Bank",
+  dirty = "Dirty",
+  money = "Cash",
+}

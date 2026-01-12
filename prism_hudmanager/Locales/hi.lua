@@ -1,0 +1,66 @@
+-- ============================================
+-- More exclusive content you will find here:
+-- Cleaned and working - hot scripts and more.
+--
+-- https://unlocknow.net/releases
+-- https://discord.gg/unlocknoww
+-- ============================================
+
+
+
+Locales["hi"] = {
+  dashboard_title = "डैशबोर्ड",
+  dashboard_subtitle = "सेटिंग्स",
+  close = "बंद करें",
+  close_hud = "HUD प्रबंधक",
+  search_placeholder = "HUD सेटिंग्स खोजें...",
+  reset_all = "सभी रीसेट करें",
+  hud_themes_section = "HUD थीम्स",
+  global_settings_section = "वैश्विक सेटिंग्स",
+  primary_color_title = "मुख्य रंग",
+  primary_color_desc = "मुख्य रंग अनुकूलित करें",
+  secondary_color_title = "द्वितीयक रंग",
+  secondary_color_desc = "द्वितीयक रंग अनुकूलित करें",
+  success_color_title = "सफलता का रंग",
+  success_color_desc = "सफलता अधिसूचना का रंग अनुकूलित करें",
+  error_color_title = "त्रुटि का रंग",
+  error_color_desc = "त्रुटि अधिसूचना का रंग अनुकूलित करें",
+  health_color_title = "स्वास्थ्य रंग",
+  health_color_desc = "स्वास्थ्य अधिसूचना का रंग अनुकूलित करें",
+  armor_color_title = "कवच रंग",
+  armor_color_desc = "कवच अधिसूचना का रंग अनुकूलित करें",
+  hunger_color_title = "भूख का रंग",
+  hunger_color_desc = "भूख अधिसूचना का रंग अनुकूलित करें",
+  thirst_color_title = "प्यास का रंग",
+  thirst_color_desc = "प्यास अधिसूचना का रंग अनुकूलित करें",
+  stamina_color_title = "सहनशक्ति रंग",
+  stamina_color_desc = "सहनशक्ति अधिसूचना का रंग अनुकूलित करें",
+  mapstate_title = "मानचित्र स्थिति",
+  mapstate_desc = "अपनी मानचित्र स्थिति चुनें",
+  mapstate_show = "दिखाएँ",
+  mapstate_onlycar = "केवल कार",
+  mapstate_hide = "छुपाएँ",
+  mapform_title = "मानचित्र का रूप",
+  mapform_disc = "अपनी मानचित्र का रूप चुनें",
+  mapform_rett = "आयताकार",
+  mapform_circle = "वृत्त",
+  hudtheme_title = "HUD थीम",
+  hudtheme_desc = "HUD थीम चुनें",
+  hudtheme_main = "मुख्य",
+  hudtheme_second = "द्वितीयक",
+  ui_move_title = "UI स्थानांतरित करें",
+  ui_move_desc = "अपनी HUD स्थानों को अनुकूलित करें",
+  ui_move_action = "संपादक खोलें",
+  exit_editor = "संपादक से बाहर निकलें",
+  save_config = "सहेजें",
+  reset = "रीसेट करें",
+  load = "लोड करें",
+  editor_mode_active = "संपादक मोड सक्रिय",
+  editor_mode_drag_hint = "तत्वों को पुन: स्थिति देने के लिए नीले हैंडल को खींचें",
+  server_name = "सर्वर नाम",
+  roleplay = "भूमिका निभाना",
+  mph = "MPH",
+  bank = "Bank",
+  dirty = "Dirty",
+  money = "Cash",
+}

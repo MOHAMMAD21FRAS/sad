@@ -1,0 +1,66 @@
+-- ============================================
+-- More exclusive content you will find here:
+-- Cleaned and working - hot scripts and more.
+--
+-- https://unlocknow.net/releases
+-- https://discord.gg/unlocknoww
+-- ============================================
+
+
+
+Locales["ru"] = {
+  dashboard_title = "ПАНЕЛЬ",
+  dashboard_subtitle = "Настройки",
+  close = "Закрыть",
+  close_hud = "Менеджер HUD",
+  search_placeholder = "Поиск настроек HUD...",
+  reset_all = "Сбросить все",
+  hud_themes_section = "Темы HUD",
+  global_settings_section = "Глобальные настройки",
+  primary_color_title = "Основной цвет",
+  primary_color_desc = "Настроить основной цвет",
+  secondary_color_title = "Вторичный цвет",
+  secondary_color_desc = "Настроить вторичный цвет",
+  success_color_title = "Цвет успеха",
+  success_color_desc = "Настроить цвет уведомления об успехе",
+  error_color_title = "Цвет ошибки",
+  error_color_desc = "Настроить цвет уведомления об ошибке",
+  health_color_title = "Цвет здоровья",
+  health_color_desc = "Настроить цвет уведомления о здоровье",
+  armor_color_title = "Цвет брони",
+  armor_color_desc = "Настроить цвет уведомления о броне",
+  hunger_color_title = "Цвет голода",
+  hunger_color_desc = "Настроить цвет уведомления о голоде",
+  thirst_color_title = "Цвет жажды",
+  thirst_color_desc = "Настроить цвет уведомления о жажде",
+  stamina_color_title = "Цвет выносливости",
+  stamina_color_desc = "Настроить цвет уведомления о выносливости",
+  mapstate_title = "Состояние карты",
+  mapstate_desc = "Выберите состояние вашей карты",
+  mapstate_show = "Показать",
+  mapstate_onlycar = "Только машина",
+  mapstate_hide = "Скрыть",
+  mapform_title = "Форма карты",
+  mapform_disc = "Выберите форму карты",
+  mapform_rett = "Прямоугольная",
+  mapform_circle = "Круг",
+  hudtheme_title = "Тема HUD",
+  hudtheme_desc = "Выберите тему HUD",
+  hudtheme_main = "Основная",
+  hudtheme_second = "Вторичная",
+  ui_move_title = "Переместить UI",
+  ui_move_desc = "Настройте расположение HUD",
+  ui_move_action = "Открыть редактор",
+  exit_editor = "Выйти из редактора",
+  save_config = "Сохранить",
+  reset = "Сбросить",
+  load = "Загрузить",
+  editor_mode_active = "Режим редактора активен",
+  editor_mode_drag_hint = "Перетащите синие маркеры, чтобы переместить элементы",
+  server_name = "Имя сервера",
+  roleplay = "Ролевая игра",
+  mph = "Миль/ч",
+  bank = "Bank",
+  dirty = "Dirty",
+  money = "Cash",
+}

@@ -1,0 +1,66 @@
+-- ============================================
+-- More exclusive content you will find here:
+-- Cleaned and working - hot scripts and more.
+--
+-- https://unlocknow.net/releases
+-- https://discord.gg/unlocknoww
+-- ============================================
+
+
+
+Locales["sv"] = {
+  dashboard_title = "DASHBOARD",
+  dashboard_subtitle = "Inställningar",
+  close = "Stäng",
+  close_hud = "HUD Hanterare",
+  search_placeholder = "Sök HUD-inställningar...",
+  reset_all = "Återställ allt",
+  hud_themes_section = "HUD-teman",
+  global_settings_section = "Globala inställningar",
+  primary_color_title = "Primär färg",
+  primary_color_desc = "Anpassa primär färg",
+  secondary_color_title = "Sekundär färg",
+  secondary_color_desc = "Anpassa sekundär färg",
+  success_color_title = "Framgångsfärg",
+  success_color_desc = "Anpassa framgångsnotisfärg",
+  error_color_title = "Felfärg",
+  error_color_desc = "Anpassa felnotsfärg",
+  health_color_title = "Hälsans färg",
+  health_color_desc = "Anpassa hälsonotisfärg",
+  armor_color_title = "Rustningsfärg",
+  armor_color_desc = "Anpassa rustningsnotisfärg",
+  hunger_color_title = "Hungerns färg",
+  hunger_color_desc = "Anpassa hunger-notisfärg",
+  thirst_color_title = "Törstens färg",
+  thirst_color_desc = "Anpassa törst-notisfärg",
+  stamina_color_title = "Uthållighetsfärg",
+  stamina_color_desc = "Anpassa uthållighetsnotisfärg",
+  mapstate_title = "Kartstatus",
+  mapstate_desc = "Välj din kartstatus",
+  mapstate_show = "Visa",
+  mapstate_onlycar = "Endast bil",
+  mapstate_hide = "Dölj",
+  mapform_title = "Kartform",
+  mapform_disc = "Välj kartform",
+  mapform_rett = "Rektangulär",
+  mapform_circle = "Cirkel",
+  hudtheme_title = "HUD-tema",
+  hudtheme_desc = "Välj HUD-tema",
+  hudtheme_main = "Huvud",
+  hudtheme_second = "Sekundär",
+  ui_move_title = "Flytta UI",
+  ui_move_desc = "Anpassa HUD-placering",
+  ui_move_action = "Öppna editor",
+  exit_editor = "Avsluta editor",
+  save_config = "Spara",
+  reset = "Återställ",
+  load = "Ladda",
+  editor_mode_active = "Editorläge aktivt",
+  editor_mode_drag_hint = "Dra de blå handtagen för att flytta element",
+  server_name = "Servernamn",
+  roleplay = "Rollspel",
+  mph = "MPH",
+  bank = "Bank",
+  dirty = "Dirty",
+  money = "Cash",
+}

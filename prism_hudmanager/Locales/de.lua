@@ -1,0 +1,66 @@
+-- ============================================
+-- More exclusive content you will find here:
+-- Cleaned and working - hot scripts and more.
+--
+-- https://unlocknow.net/releases
+-- https://discord.gg/unlocknoww
+-- ============================================
+
+
+
+Locales["de"] = {
+  dashboard_title = "DASHBOARD",
+  dashboard_subtitle = "Einstellungen",
+  close = "Schließen",
+  close_hud = "HUD-Manager",
+  search_placeholder = "HUD-Einstellungen suchen...",
+  reset_all = "Alles zurücksetzen",
+  hud_themes_section = "HUD-Themen",
+  global_settings_section = "Globale Einstellungen",
+  primary_color_title = "Primärfarbe",
+  primary_color_desc = "Primärfarbe anpassen",
+  secondary_color_title = "Sekundärfarbe",
+  secondary_color_desc = "Sekundärfarbe anpassen",
+  success_color_title = "Erfolgsfarbe",
+  success_color_desc = "Farbe für Erfolgsbenachrichtigungen anpassen",
+  error_color_title = "Fehlerfarbe",
+  error_color_desc = "Farbe für Fehlerbenachrichtigungen anpassen",
+  health_color_title = "Gesundheitsfarbe",
+  health_color_desc = "Farbe für Gesundheitsbenachrichtigungen anpassen",
+  armor_color_title = "Rüstungsfarbe",
+  armor_color_desc = "Farbe für Rüstungsbenachrichtigungen anpassen",
+  hunger_color_title = "Hungersfarbe",
+  hunger_color_desc = "Farbe für Hungerbenachrichtigungen anpassen",
+  thirst_color_title = "Durstfarbe",
+  thirst_color_desc = "Farbe für Durstbenachrichtigungen anpassen",
+  stamina_color_title = "Ausdauerfarbe",
+  stamina_color_desc = "Farbe für Ausdauerbenachrichtigungen anpassen",
+  mapstate_title = "Kartenstatus",
+  mapstate_desc = "Wählen Sie Ihren Kartenstatus",
+  mapstate_show = "Anzeigen",
+  mapstate_onlycar = "Nur Auto",
+  mapstate_hide = "Verbergen",
+  mapform_title = "Kartenform",
+  mapform_disc = "Wählen Sie Ihre Kartenform",
+  mapform_rett = "Rechteckig",
+  mapform_circle = "Kreis",
+  hudtheme_title = "HUD-Thema",
+  hudtheme_desc = "Wählen Sie ein HUD-Thema",
+  hudtheme_main = "Haupt",
+  hudtheme_second = "Sekundär",
+  ui_move_title = "UI verschieben",
+  ui_move_desc = "Passen Sie die Position Ihres HUD an",
+  ui_move_action = "Editor öffnen",
+  exit_editor = "Editor beenden",
+  save_config = "Speichern",
+  reset = "Zurücksetzen",
+  load = "Laden",
+  editor_mode_active = "Editor-Modus aktiv",
+  editor_mode_drag_hint = "Ziehen Sie die blauen Griffe, um Elemente zu verschieben",
+  server_name = "Servername",
+  roleplay = "Rollenspiel",
+  mph = "MPH",
+  bank = "Bank",
+  dirty = "Dirty",
+  money = "Cash",
+}

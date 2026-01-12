@@ -1,0 +1,66 @@
+-- ============================================
+-- More exclusive content you will find here:
+-- Cleaned and working - hot scripts and more.
+--
+-- https://unlocknow.net/releases
+-- https://discord.gg/unlocknoww
+-- ============================================
+
+
+
+Locales["it"] = {
+  dashboard_title = "Dashboard",
+  dashboard_subtitle = "Impostazioni",
+  close = "Chiudi",
+  close_hud = "Gestore HUD",
+  search_placeholder = "Cerca impostazioni HUD...",
+  reset_all = "Reimposta tutto",
+  hud_themes_section = "Temi HUD",
+  global_settings_section = "Impostazioni globali",
+  primary_color_title = "Colore primario",
+  primary_color_desc = "Personalizza il colore primario",
+  secondary_color_title = "Colore secondario",
+  secondary_color_desc = "Personalizza il colore secondario",
+  success_color_title = "Colore di successo",
+  success_color_desc = "Personalizza il colore di notifica di successo",
+  error_color_title = "Colore di errore",
+  error_color_desc = "Personalizza il colore di notifica di errore",
+  health_color_title = "Colore salute",
+  health_color_desc = "Personalizza il colore di notifica della salute",
+  armor_color_title = "Colore armatura",
+  armor_color_desc = "Personalizza il colore di notifica dell'armatura",
+  hunger_color_title = "Colore fame",
+  hunger_color_desc = "Personalizza il colore di notifica della fame",
+  thirst_color_title = "Colore sete",
+  thirst_color_desc = "Personalizza il colore di notifica della sete",
+  stamina_color_title = "Colore resistenza",
+  stamina_color_desc = "Personalizza il colore di notifica della resistenza",
+  mapstate_title = "Stato mappa",
+  mapstate_desc = "Scegli lo stato della tua mappa",
+  mapstate_show = "Mostra",
+  mapstate_onlycar = "Solo auto",
+  mapstate_hide = "Nascondi",
+  mapform_title = "Forma mappa",
+  mapform_disc = "Seleziona la forma della tua mappa",
+  mapform_rett = "Rettangolare",
+  mapform_circle = "Cerchio",
+  hudtheme_title = "Tema HUD",
+  hudtheme_desc = "Seleziona tema HUD",
+  hudtheme_main = "Principale",
+  hudtheme_second = "Secondario",
+  ui_move_title = "Sposta UI",
+  ui_move_desc = "Personalizza la posizione del tuo HUD",
+  ui_move_action = "Apri editor",
+  exit_editor = "Esci dall'editor",
+  save_config = "Salva",
+  reset = "Reimposta",
+  load = "Carica",
+  editor_mode_active = "Modalità editor attiva",
+  editor_mode_drag_hint = "Trascina le maniglie blu per riposizionare gli elementi",
+  server_name = "Nome server",
+  roleplay = "Gioco di ruolo",
+  mph = "MPH",
+  bank = "Bank",
+  dirty = "Dirty",
+  money = "Cash",
+}

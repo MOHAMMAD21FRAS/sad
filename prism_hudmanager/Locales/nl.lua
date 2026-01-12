@@ -1,0 +1,66 @@
+-- ============================================
+-- More exclusive content you will find here:
+-- Cleaned and working - hot scripts and more.
+--
+-- https://unlocknow.net/releases
+-- https://discord.gg/unlocknoww
+-- ============================================
+
+
+
+Locales["nl"] = {
+  dashboard_title = "DASHBOARD",
+  dashboard_subtitle = "Instellingen",
+  close = "Sluiten",
+  close_hud = "HUD Beheerder",
+  search_placeholder = "Zoek HUD-instellingen...",
+  reset_all = "Alles resetten",
+  hud_themes_section = "HUD Thema's",
+  global_settings_section = "Globale instellingen",
+  primary_color_title = "Primaire kleur",
+  primary_color_desc = "Pas primaire kleur aan",
+  secondary_color_title = "Secundaire kleur",
+  secondary_color_desc = "Pas secundaire kleur aan",
+  success_color_title = "Succes kleur",
+  success_color_desc = "Pas succesmeldingskleur aan",
+  error_color_title = "Foutkleur",
+  error_color_desc = "Pas foutmeldingskleur aan",
+  health_color_title = "Gezondheid kleur",
+  health_color_desc = "Pas gezondheidsmeldingskleur aan",
+  armor_color_title = "Pantser kleur",
+  armor_color_desc = "Pas pantsermeldingskleur aan",
+  hunger_color_title = "Honger kleur",
+  hunger_color_desc = "Pas hongermeldingskleur aan",
+  thirst_color_title = "Dorst kleur",
+  thirst_color_desc = "Pas dorstmeldingskleur aan",
+  stamina_color_title = "Uithoudingsvermogen kleur",
+  stamina_color_desc = "Pas uithoudingsvermogenmeldingskleur aan",
+  mapstate_title = "Kaartstatus",
+  mapstate_desc = "Kies je kaartstatus",
+  mapstate_show = "Weergeven",
+  mapstate_onlycar = "Alleen auto",
+  mapstate_hide = "Verbergen",
+  mapform_title = "Kaartvorm",
+  mapform_disc = "Selecteer je kaartvorm",
+  mapform_rett = "Rechthoekig",
+  mapform_circle = "Cirkel",
+  hudtheme_title = "HUD Thema",
+  hudtheme_desc = "Selecteer HUD Thema",
+  hudtheme_main = "Hoofd",
+  hudtheme_second = "Tweede",
+  ui_move_title = "UI verplaatsen",
+  ui_move_desc = "Pas je HUD-locaties aan",
+  ui_move_action = "Editor openen",
+  exit_editor = "Editor afsluiten",
+  save_config = "Opslaan",
+  reset = "Resetten",
+  load = "Laden",
+  editor_mode_active = "Editor modus actief",
+  editor_mode_drag_hint = "Sleep de blauwe handgrepen om elementen te verplaatsen",
+  server_name = "Servernaam",
+  roleplay = "Rollenspel",
+  mph = "MPH",
+  bank = "Bank",
+  dirty = "Dirty",
+  money = "Cash",
+}

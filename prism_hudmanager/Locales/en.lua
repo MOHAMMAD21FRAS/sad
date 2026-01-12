@@ -1,0 +1,66 @@
+-- ============================================
+-- More exclusive content you will find here:
+-- Cleaned and working - hot scripts and more.
+--
+-- https://unlocknow.net/releases
+-- https://discord.gg/unlocknoww
+-- ============================================
+
+
+
+Locales["en"] = {
+  dashboard_title = "DASHBOARD",
+  dashboard_subtitle = "Settings",
+  close = "Close",
+  close_hud = "Hud Manager",
+  search_placeholder = "Search HUD Settings...",
+  reset_all = "Reset All",
+  hud_themes_section = "HUD Themes",
+  global_settings_section = "Global Settings",
+  primary_color_title = "Primary Color",
+  primary_color_desc = "Customize primary color",
+  secondary_color_title = "Secondary Color",
+  secondary_color_desc = "Customize secondary color",
+  success_color_title = "Success Color",
+  success_color_desc = "Customize success notify color",
+  error_color_title = "Error Color",
+  error_color_desc = "Customize error notify color",
+  health_color_title = "Health Color",
+  health_color_desc = "Customize health notify color",
+  armor_color_title = "Armor Color",
+  armor_color_desc = "Customize armor notify color",
+  hunger_color_title = "Hunger Color",
+  hunger_color_desc = "Customize hunger notify color",
+  thirst_color_title = "Thirst Color",
+  thirst_color_desc = "Customize thirst notify color",
+  stamina_color_title = "Stamina Color",
+  stamina_color_desc = "Customize stamina notify color",
+  mapstate_title = "Map State",
+  mapstate_desc = "Choose your map state",
+  mapstate_show = "Show",
+  mapstate_onlycar = "Only Car",
+  mapstate_hide = "Hide",
+  mapform_title = "Map form",
+  mapform_disc = "Select your map form",
+  mapform_rett = "Rectangular",
+  mapform_circle = "Circle",
+  hudtheme_title = "HUD Theme",
+  hudtheme_desc = "Select HUD Theme",
+  hudtheme_main = "Main",
+  hudtheme_second = "Second",
+  ui_move_title = "UI Move",
+  ui_move_desc = "Customize your HUD locations",
+  ui_move_action = "Open Editor",
+  exit_editor = "Exit Editor",
+  save_config = "Save",
+  reset = "Reset",
+  load = "Load",
+  editor_mode_active = "Editor Mode Active",
+  editor_mode_drag_hint = "Drag the blue handles to reposition elements",
+  server_name = "Server Name",
+  roleplay = "Roleplay",
+  mph = "MPH",
+  bank = "Bank",
+  dirty = "Dirty",
+  money = "Cash",
+}
